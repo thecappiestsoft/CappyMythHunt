@@ -2405,7 +2405,7 @@ const chrome = () => {
   const inRoom = KM.room.guest;
   document.documentElement.lang = S.lang; $('skip').textContent = L('Przejdź do treści|Skip to content');
   const nav = (v, t) => btn(t, () => go(v), { 'aria-current': G.view === v ? 'page' : null });
-  $('top').replaceChildren(...[h('h1', {}, h('button', { type: 'button', class: 'logo', onclick: () => inRoom || go('shelf') }, 'Kapi', h('b', {}, 'Myth'), 'Hunt')),
+  $('top').replaceChildren(...[h('h1', {}, h('button', { type: 'button', class: 'logo', onclick: () => inRoom || go('shelf') }, 'Cappy', h('b', {}, 'Myth'), 'Hunt')),
     inRoom ? null : h('nav', { 'aria-label': L('Główne|Main') }, nav('shelf', 'Sprawy|Cases'), nav('class', 'Klasa|Class'), nav('teacher', 'Dla nauczyciela|For teachers')),
     btn('EN|PL', () => { S.lang = U.en() ? 'pl' : 'en'; save(); render(); }, { class: 'lang', 'aria-label': 'Switch to English|Przełącz na polski'.split('|')[U.en() ? 1 : 0] })].filter(Boolean));
   $('foot').replaceChildren(h('span', {}, L('Źródła na kartach są zmyślone, choć typowe. Prawdziwe źródła są przy wyjaśnieniach.|Sources on the cards are made up, though typical. Real sources are listed with the explanations.')), h('span', {}, '© 2026 ', h('a', { href: 'https://cappysoft.pl', target: '_blank', rel: 'noopener' }, 'CappySoft.pl')));
