@@ -1,4 +1,4 @@
-/* KapiMythHunt – półka, śledztwo, rozmowa i raport. © 2026 CappySoft.pl, licencja MIT */
+/* CappyMythHunt – półka, śledztwo, rozmowa i raport. © 2026 CappySoft.pl, licencja MIT */
 (function () {
 'use strict';
 const KM = window.KM, U = KM.ui, { $, S, L, h, btn, save } = U, G = { view: 'shelf', cs: null, subj: 'all', say: null };
@@ -140,7 +140,7 @@ const refs = c => c.refs.length ? h('ul', { class: 'refs' }, c.refs.map(r => h('
 KM.refsList = refs;
 const report = () => {
   const c = G.cs, s = cur(), t = s.talk, d = S.done[c.id];
-  return h('article', { class: 'report' }, h('header', {}, h('span', {}, 'KapiMythHunt'), h('b', {}, L('Raport ze śledztwa|Investigation report')), h('span', {}, `${L('Sprawa|Case')} ${U.num(c)}`)), h('h2', {}, L(c.claim)), h('p', { class: 'rv' }, L('Werdykt: |Verdict: '), h('b', {}, L(U.VERD[t.thesis]))),
+  return h('article', { class: 'report' }, h('header', {}, h('span', {}, 'CappyMythHunt'), h('b', {}, L('Raport ze śledztwa|Investigation report')), h('span', {}, `${L('Sprawa|Case')} ${U.num(c)}`)), h('h2', {}, L(c.claim)), h('p', { class: 'rv' }, L('Werdykt: |Verdict: '), h('b', {}, L(U.VERD[t.thesis]))),
     h('h3', {}, L('Dowody, które przekonały Kapiego|The evidence that convinced Kapi')), h('ol', {}, t.shown.map(i => h('li', {}, L(c.cards[i].x), h('small', {}, L(c.cards[i].src))))),
     h('h3', {}, L('Moje wyjaśnienie|My explanation')), h('p', { class: 'mine' }, s.text || '\u00a0'), h('h3', {}, L('Wyjaśnienie sprawy|The explanation')), h('p', {}, L(c.why)),
     h('p', { class: 'small' }, L('Źródła na kartach są zmyślone, choć typowe. Prawdziwe źródła wyjaśnienia:|Sources on the cards are made up, though typical. Real sources of the explanation:')), h('ul', { class: 'small' }, c.refs.map(r => h('li', {}, r[0] + ' – ' + r[1]))),

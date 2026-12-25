@@ -1,4 +1,4 @@
-/* KapiMythHunt – lekcja z drużynami. Czysty stan: rzutnik używa go lokalnie, a KapiRoom ma tylko przenosić akcje i widoki.
+/* CappyMythHunt – lekcja z drużynami. Czysty stan: rzutnik używa go lokalnie, a CappyRoom ma tylko przenosić akcje i widoki.
    © 2026 CappySoft.pl, licencja MIT */
 (function (G) {
 'use strict';

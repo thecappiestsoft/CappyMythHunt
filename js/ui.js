@@ -1,4 +1,4 @@
-/* KapiMythHunt – wspólne części interfejsu: zapis, język, okładki i rysunek Kapiego. © 2026 CappySoft.pl, licencja MIT */
+/* CappyMythHunt – wspólne części interfejsu: zapis, język, okładki i rysunek Kapiego. © 2026 CappySoft.pl, licencja MIT */
 (function () {
 'use strict';
 const KM = window.KM, U = KM.ui = {}, $ = U.$ = id => document.getElementById(id), KEY = 'kapimythhunt';

@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>KapiMythHunt – śledztwa w sprawie mitów</title>
-  <meta name="description" content="KapiMythHunt – gra detektywistyczna o sprawdzaniu informacji: mity i prawdziwe ciekawostki z biologii, fizyki, geografii, historii, chemii i informatyki. Za darmo, bez konta, offline. © 2026 CappySoft.pl">
+  <title>CappyMythHunt – śledztwa w sprawie mitów</title>
+  <meta name="description" content="CappyMythHunt – gra detektywistyczna o sprawdzaniu informacji: mity i prawdziwe ciekawostki z biologii, fizyki, geografii, historii, chemii i informatyki. Za darmo, bez konta, offline. © 2026 CappySoft.pl">
   <meta name="theme-color" content="#2b1638">
   <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTAiIGZpbGw9IiMyYjE2MzgiLz48Y2lyY2xlIGN4PSIyOSIgY3k9IjI4IiByPSIxOSIgZmlsbD0iI2ZmY2YxZiIvPjxwYXRoIGQ9Ik00MiAzOGwxNiAxNi02IDYtMTYtMTZ6IiBmaWxsPSIjYzgxYjU1Ii8+PHBhdGggZD0iTTE4IDIycTAtOCAxMS04dDExIDh2MTJxMCA4LTExIDh0LTExLTh6IiBmaWxsPSIjOGY1ODMwIi8+PHBhdGggZD0iTTIyIDMycTAtNCA3LTR0NyA0djRxMCA1LTcgNXQtNy01eiIgZmlsbD0iIzZmNDEyNCIvPjxjaXJjbGUgY3g9IjIzIiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjwvc3ZnPgo=" type="image/svg+xml">
   <style>
-/* KapiMythHunt – seria kieszonkowych kryminałów: bakłażanowy atrament, chłodny papier, żółć i malina. */
+/* CappyMythHunt – seria kieszonkowych kryminałów: bakłażanowy atrament, chłodny papier, żółć i malina. */
 :root{--ink:#2b1638;--ink2:#43264f;--pap:#fff;--bg:#e9e5f0;--soft:#f5f2f9;--line:#c6bcd2;--dim:#63526e;--yel:#ffcf1f;--ras:#c81b55;--ok:#14704a;--bad:#a8331c;--focus:#1457d6;
 --cond:"Bahnschrift Condensed","Bahnschrift","DIN Condensed","Roboto Condensed","Arial Narrow",system-ui,sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
 *{box-sizing:border-box}[hidden]{display:none!important}
@@ -110,7 +110,7 @@ dialog{border:0;border-radius:6px;padding:0;width:min(620px,calc(100vw - 20px));
   <dialog id="dlg"></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
   <script>
-/* KapiMythHunt – zasady gry: wiarygodność kart, werdykt z dowodów i rozmowa. Bez DOM. © 2026 CappySoft.pl, licencja MIT */
+/* CappyMythHunt – zasady gry: wiarygodność kart, werdykt z dowodów i rozmowa. Bez DOM. © 2026 CappySoft.pl, licencja MIT */
 (function (G) {
 'use strict';
 const KM = G.KM = G.KM || {};
@@ -258,7 +258,7 @@ if (typeof module === 'object') module.exports = KM;
 
 </script>
   <script>
-/* KapiMythHunt – lekcja z drużynami. Czysty stan: rzutnik używa go lokalnie, a KapiRoom ma tylko przenosić akcje i widoki.
+/* CappyMythHunt – lekcja z drużynami. Czysty stan: rzutnik używa go lokalnie, a CappyRoom ma tylko przenosić akcje i widoki.
    © 2026 CappySoft.pl, licencja MIT */
 (function (G) {
 'use strict';
@@ -303,7 +303,7 @@ K.board = (s, cs) => ({ phase: s.phase, claim: cs.claim, reveal: s.phase === 're
 
 </script>
   <script>
-/* KapiMythHunt – sprawy: biologia i fizyka. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe.
+/* CappyMythHunt – sprawy: biologia i fizyka. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe.
    Karta: C(typ, strona, 'kto·skąd wie·sprawdzalne·ktoś zarabia', treść, źródło) */
 (function (G) {
 'use strict';
@@ -544,7 +544,7 @@ KM.CASES.push(
 
 </script>
   <script>
-/* KapiMythHunt – sprawy: geografia i historia. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe. */
+/* CappyMythHunt – sprawy: geografia i historia. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe. */
 (function (G) {
 'use strict';
 const KM = G.KM = G.KM || {}; KM.CASES = KM.CASES || [];
@@ -760,7 +760,7 @@ KM.CASES.push(
 
 </script>
   <script>
-/* KapiMythHunt – sprawy: chemia i informatyka. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe. */
+/* CappyMythHunt – sprawy: chemia i informatyka. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe. */
 (function (G) {
 'use strict';
 const KM = G.KM = G.KM || {}; KM.CASES = KM.CASES || [];
@@ -955,7 +955,7 @@ KM.CASES.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 
 </script>
   <script>
-/* KapiMythHunt – kwestie Kapiego. Każda kwestia ma warianty; wybór zależy od przebiegu rozmowy, a nie od losu. „polski|English” */
+/* CappyMythHunt – kwestie Kapiego. Każda kwestia ma warianty; wybór zależy od przebiegu rozmowy, a nie od losu. „polski|English” */
 (function (G) {
 'use strict';
 const KM = G.KM = G.KM || {};
@@ -1056,7 +1056,7 @@ KM.greet = log => {
 
 </script>
   <script>
-/* KapiMythHunt – wspólne części interfejsu: zapis, język, okładki i rysunek Kapiego. © 2026 CappySoft.pl, licencja MIT */
+/* CappyMythHunt – wspólne części interfejsu: zapis, język, okładki i rysunek Kapiego. © 2026 CappySoft.pl, licencja MIT */
 (function () {
 'use strict';
 const KM = window.KM, U = KM.ui = {}, $ = U.$ = id => document.getElementById(id), KEY = 'kapimythhunt';
@@ -1105,14 +1105,14 @@ U.pips = r => h('span', { class: 'pips', role: 'img', 'aria-label': `${L('Wiaryg
 
 </script>
   <script>
-/* KapiRoom 1.1 – pokoje klasowe bez kont i bez własnego serwera, w jednym pliku bez zależności.
+/* CappyRoom 1.1 – pokoje klasowe bez kont i bez własnego serwera, w jednym pliku bez zależności.
    Prowadzący (rzutnik) jest źródłem prawdy; uczestnicy dołączają kodem, linkiem albo kodem QR.
    Treść jest szyfrowana między przeglądarkami. Publiczne brokery MQTT widzą tylko szyfrogramy, a gdy sieć pozwala,
    dane idą bezpośrednio (WebRTC). Opis API, modelu bezpieczeństwa i ograniczeń: README.md.
-   Klient MQTT i pomysł z przekaźnikiem: KapiPlanner; generator QR: CappyCad (oba CappySoft.pl, MIT).
+   Klient MQTT i pomysł z przekaźnikiem: CappyPlanner; generator QR: CappyCad (oba CappySoft.pl, MIT).
    Licencja MIT. © 2026 CappySoft.pl */
 (function (root, factory) {
-  if (typeof module === 'object' && module.exports) module.exports = factory(); else root.KapiRoom = factory();
+  if (typeof module === 'object' && module.exports) module.exports = factory(); else root.CappyRoom = factory();
 })(typeof self !== 'undefined' ? self : globalThis, function () {
 'use strict';
 const VERSION = '1.1.0';
@@ -1193,7 +1193,7 @@ class Emitter {
   /** nasłuch; zwraca funkcję, która go wyłącza */
   on(ev, fn) { for (const e of ev.split(' ')) { if (!this._l.has(e)) this._l.set(e, new Set()); this._l.get(e).add(fn); } return () => this.off(ev, fn); }
   off(ev, fn) { for (const e of ev.split(' ')) { const s = this._l.get(e); if (s) s.delete(fn); } }
-  emit(ev, arg) { const s = this._l.get(ev); if (s) for (const fn of [...s]) { try { fn(arg); } catch (e) { console.error('KapiRoom:', ev, e); } } }
+  emit(ev, arg) { const s = this._l.get(ev); if (s) for (const fn of [...s]) { try { fn(arg); } catch (e) { console.error('CappyRoom:', ev, e); } } }
 }
 /** zegar, który nie zwalnia w karcie schowanej w tle (Worker); gdy Worker niedostępny – zwykły interwał */
 function ticker(ms, fn) {
@@ -1207,7 +1207,7 @@ function ticker(ms, fn) {
   const iv = setInterval(fn, ms); return () => clearInterval(iv);
 }
 /** zadania asynchroniczne po kolei, żeby wiadomości się nie wyprzedzały */
-const serial = () => { let p = Promise.resolve(); return fn => (p = p.then(fn).catch(e => { if (!e || !/^(Operation|Data|Syntax)Error$/.test(e.name)) console.warn('KapiRoom:', e); })); };
+const serial = () => { let p = Promise.resolve(); return fn => (p = p.then(fn).catch(e => { if (!e || !/^(Operation|Data|Syntax)Error$/.test(e.name)) console.warn('CappyRoom:', e); })); };
 
 /* ============ kryptografia ============ */
 const EC = { name: 'ECDH', namedCurve: 'P-256' }, DS = { name: 'ECDSA', namedCurve: 'P-256' }, SG = { name: 'ECDSA', hash: 'SHA-256' };
@@ -1919,7 +1919,7 @@ class Host extends Emitter {
   _unique(n, me) { const t = new Set([...this._people.values()].filter(p => p !== me).map(p => p.nick && p.nick.toLowerCase())); let k = n; for (let i = 2; t.has(k.toLowerCase()); i++) k = n + ' ' + i; return k; }
   _smallest() { const c = new Map(this._teams.map(t => [t.id, 0])); for (const p of this._people.values()) if (c.has(p.team)) c.set(p.team, c.get(p.team) + 1); return [...c].sort((a, b) => a[1] - b[1])[0][0]; }
   _view(p) { return { id: p.id, nick: p.nick, want: p.want, team: p.team, pilot: p.pilot, role: this._roleOf(p), online: p.on, version: p.ver || '', via: dcOpen(p) ? 'p2p' : 'relay', data: p.data }; }
-  _need(id) { const p = this._people.get(id); if (!p) throw new Error('KapiRoom: nie ma uczestnika ' + id); return p; }
+  _need(id) { const p = this._people.get(id); if (!p) throw new Error('CappyRoom: nie ma uczestnika ' + id); return p; }
 
   /* ---- API: pokój ---- */
   /** kod do pokazania na rzutniku, np. K7MX-4QTR */
@@ -1986,7 +1986,7 @@ class Host extends Emitter {
   /* ---- API: głosowanie ---- */
   /** { question, options: [{ id, text, ... }], seconds, anonymous, pick, allowChange, autoClose, meta, validate(osoba, wybór) } */
   openRound(o) {
-    if (this._round && this._round.open) this.closeRound('replaced'); const opts = (o.options || []).map((x, i) => (typeof x === 'object' ? Object.assign({}, clone(x), { id: String(x.id != null ? x.id : i) }) : { id: String(i), text: String(x) })); if (opts.length < 2 || new Set(opts.map(x => x.id)).size !== opts.length) throw new Error('KapiRoom: runda potrzebuje co najmniej dwóch odpowiedzi o różnych id');
+    if (this._round && this._round.open) this.closeRound('replaced'); const opts = (o.options || []).map((x, i) => (typeof x === 'object' ? Object.assign({}, clone(x), { id: String(x.id != null ? x.id : i) }) : { id: String(i), text: String(x) })); if (opts.length < 2 || new Set(opts.map(x => x.id)).size !== opts.length) throw new Error('CappyRoom: runda potrzebuje co najmniej dwóch odpowiedzi o różnych id');
     this._round = { id: b64(rnd(6)), question: o.question == null ? '' : clone(o.question), options: opts, open: true, startedAt: Date.now(), endsAt: o.seconds ? Date.now() + o.seconds * 1000 : 0, anonymous: !!o.anonymous, pick: Math.max(1, Math.min(opts.length, o.pick || 1)), allowChange: !o.anonymous && o.allowChange !== false, autoClose: !!o.autoClose, meta: clone(o.meta), result: null, votes: new Map(), voted: new Set(), tally: {}, why: '', validate: o.validate || null };
     this._touch('v'); this.emit('round', this.round); return this.round;
   }
@@ -2211,13 +2211,13 @@ return {
 
 </script>
   <script>
-/* KapiMythHunt – lekcja z telefonami przez KapiRoom. Stan i zasady są w klasa.js; tutaj tylko przesyłanie i ekran telefonu.
+/* CappyMythHunt – lekcja z telefonami przez CappyRoom. Stan i zasady są w klasa.js; tutaj tylko przesyłanie i ekran telefonu.
    © 2026 CappySoft.pl, licencja MIT */
 (function () {
 'use strict';
-const KM = window.KM, KR = window.KapiRoom, U = KM.ui, K = KM.klasa, { S, L, h, btn } = U;
+const KM = window.KM, KR = window.CappyRoom, U = KM.ui, K = KM.klasa, { S, L, h, btn } = U;
 const R = KM.room = { on: !!KR, host: null, guest: null, busy: false, err: '', msg: '', pick: null, swap: null };
-const PUB = 'https://app.cappysoft.pl/KapiMythHunt/', RKEY = 'kapimythhunt.room';
+const PUB = 'https://app.cappysoft.pl/CappyMythHunt/', RKEY = 'kapimythhunt.room';
 const cfg = () => {
   const c = { app: 'kapimythhunt', nicks: 'generated', lang: S.lang }; if (location.protocol === 'file:') c.joinUrl = PUB;
   const q = new URLSearchParams(location.search), mine = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.protocol === 'file:';   // tylko pokazy i testy na tym komputerze
@@ -2319,7 +2319,7 @@ R.start = async () => {
 
 </script>
   <script>
-/* KapiMythHunt – panel nauczyciela, edytor spraw i lekcja z drużynami. © 2026 CappySoft.pl, licencja MIT */
+/* CappyMythHunt – panel nauczyciela, edytor spraw i lekcja z drużynami. © 2026 CappySoft.pl, licencja MIT */
 (function () {
 'use strict';
 const KM = window.KM, U = KM.ui, { S, L, h, btn, save } = U, T = { sel: new Set(), open: null, edit: null, pick: null };
@@ -2333,14 +2333,14 @@ const sheet = c => {
     h('h4', {}, L('Karty i ich ocena|Cards and their ratings')), h('p', { class: 'dim' }, L('Gwiazdka oznacza kartę ze wzorcowej teczki. Źródła na kartach są zmyślone.|A star marks a card from the model file. Sources on the cards are made up.')),
     h('div', { class: 'tw' }, h('table', {}, h('thead', {}, h('tr', {}, ['Karta|Card', 'Strona|Side', ...U.QS, 'Suma|Total'].map(x => h('th', { scope: 'col' }, L(x))))), h('tbody', {}, c.cards.map((k, i) => h('tr', {}, h('td', {}, best.includes(i) ? h('b', {}, '★ ') : null, L(k.x), h('small', {}, L(k.src))), h('td', {}, L(U.SIDE[k.s])), [...k.f].map(f => h('td', {}, L(f === '1' ? 'tak|yes' : 'nie|no'))), h('td', {}, KM.cred(k) + '/3')))))));
 };
-const openFile = () => { const i = h('input', { type: 'file', accept: '.kapimyth,.json,application/json', onchange: async () => { const f = i.files[0]; if (!f) return; try { if (f.size > 200000) throw new Error('size'); KM.addOwn(KM.clean(JSON.parse(await f.text()))); U.toast('Sprawa dodana na półkę.|Case added to the shelf.'); rer(true); } catch (e) { U.toast('To nie jest plik sprawy KapiMythHunt.|This is not a KapiMythHunt case file.'); } } }); i.click(); };
+const openFile = () => { const i = h('input', { type: 'file', accept: '.cappymyth,.kapimyth,.json,application/json', onchange: async () => { const f = i.files[0]; if (!f) return; try { if (f.size > 200000) throw new Error('size'); KM.addOwn(KM.clean(JSON.parse(await f.text()))); U.toast('Sprawa dodana na półkę.|Case added to the shelf.'); rer(true); } catch (e) { U.toast('To nie jest plik sprawy CappyMythHunt.|This is not a CappyMythHunt case file.'); } } }); i.click(); };
 KM.teacherView = () => [
   h('section', { class: 'page' }, h('h2', {}, L('Panel nauczyciela|Teacher panel')), h('p', {}, L('Tu są rozwiązania wszystkich spraw. Jedna sprawa zajmuje 10–15 minut.|This page contains the solutions to all cases. One case takes 10–15 minutes.')),
     h('details', { class: 'box' }, h('summary', {}, L('Jak działa ocena i rozmowa|How ratings and the talk work')), h('ul', {}, ['Karta dostaje po punkcie za „tak” w pytaniach: kto, skąd wie, czy da się sprawdzić. Traci punkt, gdy ktoś zarabia na tym, że uwierzymy.|A card gets one point for each “yes” to: who, how they know, whether it can be checked. It loses one if someone profits from our belief.', 'Werdykt wynika z kart z wynikiem 2–3. Tylko przeciw: mit. Tylko za: prawda. Po obu stronach: to bardziej skomplikowane.|The verdict follows from cards scoring 2–3. Only against: myth. Only for: true. On both sides: more complicated.', 'Do przekonania Kapiego trzeba co najmniej dwóch wiarygodnych kart na temat i rzeczowej rozmowy. Sama uprzejmość nie wystarczy, a po drwinie trzeba przeprosić.|Convincing Kapi takes at least two credible cards on the topic and a decent conversation. Politeness alone is not enough, and after mocking you must apologise.', 'Postępy zapisują się tylko w tej przeglądarce. Nic nie trafia na serwer.|Progress is saved only in this browser. Nothing is sent to a server.', 'W zestawie nie ma gorących tematów społecznych ani zdrowotnych. Jeśli klasa ich potrzebuje, można dodać własną sprawę w edytorze.|The set contains no heated social or health topics. If your class needs them, add your own case in the editor.'].map(x => h('li', {}, L(x))))),
     h('div', { class: 'row' }, btn(S.draft && (S.draft.claim || S.draft.why || S.draft.cards.some(k => k.x || k.src)) ? 'Wróć do szkicu|Back to the draft' : 'Nowa sprawa|New case', () => { T.edit = null; KM.go('edit'); }, { class: 'go' }), btn('Wczytaj sprawę z pliku|Load a case from a file', openFile), btn('Wyczyść postępy|Clear progress', e => { const b = e.target; if (b.dataset.sure) { S.done = {}; S.cur = {}; S.log = []; S.set = null; save(); rer(true); U.toast('Postępy wyczyszczone. Własne sprawy zostały.|Progress cleared. Your own cases are kept.'); } else { b.dataset.sure = 1; b.textContent = L('Na pewno wyczyścić?|Really clear?'); } })),
     h('div', { class: 'box row' }, h('span', {}, L(`Zestaw dla klasy: ${T.sel.size}|Set for the class: ${T.sel.size}`)), btn('Kopiuj link do zestawu|Copy link to the set', () => U.copy(U.base() + '#set=' + [...T.sel].join(',')), { disabled: !T.sel.size }), h('span', { class: 'dim' }, L('Zaznacz sprawy z listy. Uczniowie zobaczą na półce tylko je.|Tick cases on the list. Students will see only those on their shelf.')))),
   h('ul', { class: 'tlist' }, U.all().map(c => h('li', { class: 's-' + c.subj }, h('div', { class: 'trow' }, c.custom ? h('span', { class: 'no' }, '★') : h('input', { type: 'checkbox', checked: T.sel.has(c.id), 'aria-label': L('Dodaj do zestawu|Add to the set') + ': ' + L(c.claim), onchange: e => { e.target.checked ? T.sel.add(c.id) : T.sel.delete(c.id); rer(true); } }), h('button', { type: 'button', class: 'tname', 'aria-expanded': String(T.open === c.id), onclick: () => { T.open = T.open === c.id ? null : c.id; rer(true); } }, h('b', {}, U.num(c) + '. ' + L(c.claim)), h('span', {}, L(U.SUBJ[c.subj]) + ' · ' + L(U.VERD[c.verdict]))),
-    c.custom ? h('div', { class: 'row' }, btn('Edytuj|Edit', e => { const b = e.target; if (S.draft && S.draft.id !== c.id && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = L('Porzucić obecny szkic?|Discard the current draft?'); return; } if (!S.draft || S.draft.id !== c.id) S.draft = null; T.edit = c.id; KM.go('edit'); }), btn('Link', async () => { const u = U.base() + '#own=' + await KM.pack(c); U.copy(u); }), btn('Plik|File', () => U.download(c.id.replace(/^own-/, '') + '.kapimyth', JSON.stringify(c, null, 1))), btn('Usuń|Delete', e => { const b = e.target; if (b.dataset.sure) { S.own = S.own.filter(x => x !== c); delete S.cur[c.id]; delete S.done[c.id]; save(); rer(true); } else { b.dataset.sure = 1; b.textContent = L('Na pewno?|Sure?'); } })) : btn('Link', () => U.copy(U.base() + '#s=' + c.id))), T.open === c.id ? sheet(c) : null)))
+    c.custom ? h('div', { class: 'row' }, btn('Edytuj|Edit', e => { const b = e.target; if (S.draft && S.draft.id !== c.id && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = L('Porzucić obecny szkic?|Discard the current draft?'); return; } if (!S.draft || S.draft.id !== c.id) S.draft = null; T.edit = c.id; KM.go('edit'); }), btn('Link', async () => { const u = U.base() + '#own=' + await KM.pack(c); U.copy(u); }), btn('Plik|File', () => U.download(c.id.replace(/^own-/, '') + '.cappymyth', JSON.stringify(c, null, 1))), btn('Usuń|Delete', e => { const b = e.target; if (b.dataset.sure) { S.own = S.own.filter(x => x !== c); delete S.cur[c.id]; delete S.done[c.id]; save(); rer(true); } else { b.dataset.sure = 1; b.textContent = L('Na pewno?|Sure?'); } })) : btn('Link', () => U.copy(U.base() + '#s=' + c.id))), T.open === c.id ? sheet(c) : null)))
 ];
 
 /* ---------- edytor ---------- */
@@ -2366,7 +2366,7 @@ KM.editView = () => {
     fld('open', 'Kapi przychodzi z wiadomością|Kapi brings the news', 2, 400), fld('reason', 'Jego powód|His reason', 2, 400, 'Dlaczego tak myśli? Bez wyśmiewania kogokolwiek.|Why does he think so? Without mocking anyone.'), fld('grain', 'Reakcja na ziarno prawdy|Reaction to the grain of truth', 2, 400), fld('try', 'Doświadczenie do powtórzenia (opcjonalnie)|Experiment to repeat (optional)', 2, 500), fld('end', 'Co mówi, gdy da się przekonać|What he says once convinced', 2, 500),
     h('h3', {}, L('Karty dowodów|Evidence cards')), h('p', { class: 'dim' }, L('Zaznacz, na które pytania odpowiedź brzmi „tak”. Źródło powinno pozwalać to odgadnąć.|Tick the questions answered “yes”. The source should let students work this out.')), d.cards.map(cardEd), d.cards.length < 10 ? btn('Dodaj kartę|Add a card', () => { d.cards.push({ t: 'forum', s: '0', f: '0000', x: '', src: '' }); save(); rer(true); }) : null,
     h('h3', {}, L('Dla nauczyciela i do raportu|For the teacher and the report')), fld('why', 'Wyjaśnienie|Explanation', 5, 2000), lines('refs', 'Prawdziwe źródła|Real sources', 'Każde w osobnym wierszu: nazwa, spacja, adres https://…|One per line: name, space, https://… address', r => r[0] + ' ' + r[1], a => a.map(x => { const m = x.match(/^(.*?)\s*(https?:\/\/\S+)$/i); return m ? [m[1] || m[2], m[2]] : null; }).filter(Boolean)), lines('q', 'Pytania na lekcję|Questions for the lesson', 'Każde w osobnym wierszu.|One per line.', x => x, a => a),
-    out, h('div', { class: 'row' }, btn('Zapisz na półce|Save to the shelf', guard(() => { S.draft = null; save(); U.toast('Sprawa jest na półce.|The case is on the shelf.'); KM.go('teacher'); }), { class: 'go' }), btn('Wypróbuj|Try it out', guard(c => KM.go('case', c.id))), btn('Kopiuj link|Copy link', guard(async c => U.copy(U.base() + '#own=' + await KM.pack(c)))), btn('Zapisz do pliku|Save to a file', guard(c => U.download(c.id.replace(/^own-/, '') + '.kapimyth', JSON.stringify(c, null, 1)))), btn('Porzuć szkic|Discard the draft', e => { const b = e.target; if (b.dataset.sure) { S.draft = null; save(); KM.go('teacher'); } else { b.dataset.sure = 1; b.textContent = L('Na pewno porzucić?|Really discard?'); } }, { class: 'plain' })));
+    out, h('div', { class: 'row' }, btn('Zapisz na półce|Save to the shelf', guard(() => { S.draft = null; save(); U.toast('Sprawa jest na półce.|The case is on the shelf.'); KM.go('teacher'); }), { class: 'go' }), btn('Wypróbuj|Try it out', guard(c => KM.go('case', c.id))), btn('Kopiuj link|Copy link', guard(async c => U.copy(U.base() + '#own=' + await KM.pack(c)))), btn('Zapisz do pliku|Save to a file', guard(c => U.download(c.id.replace(/^own-/, '') + '.cappymyth', JSON.stringify(c, null, 1)))), btn('Porzuć szkic|Discard the draft', e => { const b = e.target; if (b.dataset.sure) { S.draft = null; save(); KM.go('teacher'); } else { b.dataset.sure = 1; b.textContent = L('Na pewno porzucić?|Really discard?'); } }, { class: 'plain' })));
 };
 
 /* ---------- klasa: rzutnik ---------- */
@@ -2394,7 +2394,7 @@ KM.classView = () => {
 
 </script>
   <script>
-/* KapiMythHunt – półka, śledztwo, rozmowa i raport. © 2026 CappySoft.pl, licencja MIT */
+/* CappyMythHunt – półka, śledztwo, rozmowa i raport. © 2026 CappySoft.pl, licencja MIT */
 (function () {
 'use strict';
 const KM = window.KM, U = KM.ui, { $, S, L, h, btn, save } = U, G = { view: 'shelf', cs: null, subj: 'all', say: null };
@@ -2536,7 +2536,7 @@ const refs = c => c.refs.length ? h('ul', { class: 'refs' }, c.refs.map(r => h('
 KM.refsList = refs;
 const report = () => {
   const c = G.cs, s = cur(), t = s.talk, d = S.done[c.id];
-  return h('article', { class: 'report' }, h('header', {}, h('span', {}, 'KapiMythHunt'), h('b', {}, L('Raport ze śledztwa|Investigation report')), h('span', {}, `${L('Sprawa|Case')} ${U.num(c)}`)), h('h2', {}, L(c.claim)), h('p', { class: 'rv' }, L('Werdykt: |Verdict: '), h('b', {}, L(U.VERD[t.thesis]))),
+  return h('article', { class: 'report' }, h('header', {}, h('span', {}, 'CappyMythHunt'), h('b', {}, L('Raport ze śledztwa|Investigation report')), h('span', {}, `${L('Sprawa|Case')} ${U.num(c)}`)), h('h2', {}, L(c.claim)), h('p', { class: 'rv' }, L('Werdykt: |Verdict: '), h('b', {}, L(U.VERD[t.thesis]))),
     h('h3', {}, L('Dowody, które przekonały Kapiego|The evidence that convinced Kapi')), h('ol', {}, t.shown.map(i => h('li', {}, L(c.cards[i].x), h('small', {}, L(c.cards[i].src))))),
     h('h3', {}, L('Moje wyjaśnienie|My explanation')), h('p', { class: 'mine' }, s.text || '\u00a0'), h('h3', {}, L('Wyjaśnienie sprawy|The explanation')), h('p', {}, L(c.why)),
     h('p', { class: 'small' }, L('Źródła na kartach są zmyślone, choć typowe. Prawdziwe źródła wyjaśnienia:|Sources on the cards are made up, though typical. Real sources of the explanation:')), h('ul', { class: 'small' }, c.refs.map(r => h('li', {}, r[0] + ' – ' + r[1]))),

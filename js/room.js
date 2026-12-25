@@ -1,10 +1,10 @@
-/* KapiMythHunt – lekcja z telefonami przez KapiRoom. Stan i zasady są w klasa.js; tutaj tylko przesyłanie i ekran telefonu.
+/* CappyMythHunt – lekcja z telefonami przez CappyRoom. Stan i zasady są w klasa.js; tutaj tylko przesyłanie i ekran telefonu.
    © 2026 CappySoft.pl, licencja MIT */
 (function () {
 'use strict';
-const KM = window.KM, KR = window.KapiRoom, U = KM.ui, K = KM.klasa, { S, L, h, btn } = U;
+const KM = window.KM, KR = window.CappyRoom, U = KM.ui, K = KM.klasa, { S, L, h, btn } = U;
 const R = KM.room = { on: !!KR, host: null, guest: null, busy: false, err: '', msg: '', pick: null, swap: null };
-const PUB = 'https://app.cappysoft.pl/KapiMythHunt/', RKEY = 'kapimythhunt.room';
+const PUB = 'https://app.cappysoft.pl/CappyMythHunt/', RKEY = 'kapimythhunt.room';
 const cfg = () => {
   const c = { app: 'kapimythhunt', nicks: 'generated', lang: S.lang }; if (location.protocol === 'file:') c.joinUrl = PUB;
   const q = new URLSearchParams(location.search), mine = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.protocol === 'file:';   // tylko pokazy i testy na tym komputerze

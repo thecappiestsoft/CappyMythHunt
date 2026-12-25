@@ -1,4 +1,4 @@
-/* KapiMythHunt – zasady gry: wiarygodność kart, werdykt z dowodów i rozmowa. Bez DOM. © 2026 CappySoft.pl, licencja MIT */
+/* CappyMythHunt – zasady gry: wiarygodność kart, werdykt z dowodów i rozmowa. Bez DOM. © 2026 CappySoft.pl, licencja MIT */
 (function (G) {
 'use strict';
 const KM = G.KM = G.KM || {};

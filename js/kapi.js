@@ -1,4 +1,4 @@
-/* KapiMythHunt – kwestie Kapiego. Każda kwestia ma warianty; wybór zależy od przebiegu rozmowy, a nie od losu. „polski|English” */
+/* CappyMythHunt – kwestie Kapiego. Każda kwestia ma warianty; wybór zależy od przebiegu rozmowy, a nie od losu. „polski|English” */
 (function (G) {
 'use strict';
 const KM = G.KM = G.KM || {};

@@ -1,8 +1,8 @@
-# KapiMythHunt
+# CappyMythHunt
 
 **Śledztwa w sprawie popularnych mitów.** Kapi przynosi rewelację od wujka, a Ty sprawdzasz, czy to prawda: odwracasz karty dowodów, oceniasz źródła i rozmawiasz z Kapim tak, żeby go przekonać, a nie obrazić. Działa w przeglądarce, bez instalacji i konta, po polsku i po angielsku. Internet jest potrzebny tylko do lekcji z telefonami. Dla szkoły podstawowej (klasy 6–8), liceum i technikum.
 
-**Uruchom:** otwórz `index.html` albo jednoplikową wersję `dist/KapiMythHunt.html`.
+**Uruchom:** otwórz `index.html` albo jednoplikową wersję `dist/CappyMythHunt.html`.
 
 ## Co jest w środku
 
@@ -19,7 +19,7 @@ Nie ma limitu czasu, rankingu ani AI.
 
 - **Panel:** werdykty, wyjaśnienia, źródła, ocena każdej karty, pytania na lekcję i doświadczenia. Panel nie ma hasła, więc uczniowie też mogą go otworzyć.
 - **Zestaw dla klasy:** link, po którym uczniowie widzą tylko wybrane sprawy.
-- **Edytor spraw:** sprawdza na bieżąco, czy sprawę da się rozwiązać. Gotową sprawę wyślesz linkiem albo plikiem `.kapimyth`.
+- **Edytor spraw:** sprawdza na bieżąco, czy sprawę da się rozwiązać. Gotową sprawę wyślesz linkiem albo plikiem `.cappymyth`.
 - **Klasa bez telefonów:** podział kart na 2–6 drużyn, wymiana na rzutniku, karty do wycięcia i głosowanie przez podniesienie ręki.
 - **Klasa z telefonami:** uczniowie dołączają kodem, linkiem lub kodem QR. Każda drużyna ma inne karty, wymienia je z innymi, a potem cała klasa głosuje nad werdyktem. Głosy widać dopiero po odsłonięciu, a szybkość nie ma znaczenia.
 
@@ -34,15 +34,15 @@ Lekcja z telefonami korzysta z publicznych serwerów pośredniczących. Treść 
 ## Ograniczenia lekcji z telefonami
 
 - Karta prowadzącego musi być otwarta przez całą lekcję.
-- Jeśli prowadzący otworzy grę z dysku, link i kod QR prowadzą do `app.cappysoft.pl/KapiMythHunt/`, więc działają dopiero po opublikowaniu gry pod tym adresem.
+- Jeśli prowadzący otworzy grę z dysku, link i kod QR prowadzą do `app.cappysoft.pl/CappyMythHunt/`, więc działają dopiero po opublikowaniu gry pod tym adresem.
 - Szkolna sieć może blokować połączenie. Wtedy zostaje lekcja bez telefonów.
 
 ## Dla programistów
 
 - `js/engine.js` – zasady oceny i rozmowy, `js/kapi.js` – kwestie Kapiego, `js/cases-*.js` – sprawy
-- `js/app.js` i `js/ui.js` – gra, `js/teacher.js` – panel, edytor i lekcja, `js/klasa.js` – stan lekcji z drużynami, `js/room.js` – pokój i widok ucznia, `js/kapi-room.js` – niezmieniona kopia KapiRoom 1.1.0
+- `js/app.js` i `js/ui.js` – gra, `js/teacher.js` – panel, edytor i lekcja, `js/klasa.js` – stan lekcji z drużynami, `js/room.js` – pokój i widok ucznia, `js/kapi-room.js` – niezmieniona kopia CappyRoom 1.1.0
 - `node tools/test.js` – sprawdza m.in., że każdą sprawę da się rozwiązać, a słabe dowody nie wystarczają
-- `node tools/bundle.js` – buduje `dist/KapiMythHunt.html`
+- `node tools/bundle.js` – buduje `dist/CappyMythHunt.html`
 - `node tools/browser-test.js` – po zbudowaniu `dist/` sprawdza w Chrome pokój, pliki i obsługę klawiaturą
 
 Zasady i układ opisuje [plan](docs/plan.md). Licencja MIT. © 2026 [CappySoft.pl](https://cappysoft.pl)

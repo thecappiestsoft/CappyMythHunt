@@ -1,4 +1,4 @@
-# KapiMythHunt – plan
+# CappyMythHunt – plan
 
 ## Zasada, na której stoi gra
 
@@ -35,14 +35,14 @@ Przekonanie liczy się z zestawu pokazanych kart, a dodatki z rozmowy mają gór
 ## Nauczyciel
 
 - Panel: wyjaśnienie, prawdziwe źródła, wzorcowa teczka, ocena każdej karty, pytania na lekcję, link do wybranych spraw.
-- Edytor: formularz sprawy, kontrola tą samą regułą co w testach, próba, plik `.kapimyth` i link (cała sprawa w adresie po `#`).
+- Edytor: formularz sprawy, kontrola tą samą regułą co w testach, próba, plik `.cappymyth` i link (cała sprawa w adresie po `#`).
 - Gorące tematy społeczne i zdrowotne: nie ma ich w zestawie; nauczyciel może dodać je sam w edytorze.
 
 ## Praca w klasie
 
 Bez pokoju: rzutnik, podział kart na drużyny (także do druku), wymiana kart, głosowanie przez podniesienie ręki.
 
-Z pokojem: `js/klasa.js` trzyma cały stan lekcji w zwykłym obiekcie i zmienia go tylko przez `reduce(stan, akcja)`. `js/room.js` używa modułu KapiRoom 1.1.0 (`js/kapi-room.js`) tylko do przenoszenia akcji do prowadzącego i widoków do uczniów. Telefon dostaje `phone()` (karty drużyny, propozycje, własny głos) i `board()` (etap lekcji), nigdy oceny kart ani werdykt przed odsłonięciem:
+Z pokojem: `js/klasa.js` trzyma cały stan lekcji w zwykłym obiekcie i zmienia go tylko przez `reduce(stan, akcja)`. `js/room.js` używa modułu CappyRoom 1.1.0 (`js/kapi-room.js`) tylko do przenoszenia akcji do prowadzącego i widoków do uczniów. Telefon dostaje `phone()` (karty drużyny, propozycje, własny głos) i `board()` (etap lekcji), nigdy oceny kart ani werdykt przed odsłonięciem:
 
 | Akcja ucznia | Znaczenie |
 | --- | --- |

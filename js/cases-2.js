@@ -1,4 +1,4 @@
-/* KapiMythHunt – sprawy: geografia i historia. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe. */
+/* CappyMythHunt – sprawy: geografia i historia. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe. */
 (function (G) {
 'use strict';
 const KM = G.KM = G.KM || {}; KM.CASES = KM.CASES || [];

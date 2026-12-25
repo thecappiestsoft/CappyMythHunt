@@ -1,4 +1,4 @@
-/* KapiMythHunt – sprawy: biologia i fizyka. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe.
+/* CappyMythHunt – sprawy: biologia i fizyka. Teksty „polski|English”. Źródła na kartach są zmyślone, refs są prawdziwe.
    Karta: C(typ, strona, 'kto·skąd wie·sprawdzalne·ktoś zarabia', treść, źródło) */
 (function (G) {
 'use strict';

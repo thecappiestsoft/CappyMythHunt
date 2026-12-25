@@ -1,4 +1,4 @@
-/* KapiMythHunt – seria kieszonkowych kryminałów: bakłażanowy atrament, chłodny papier, żółć i malina. */
+/* CappyMythHunt – seria kieszonkowych kryminałów: bakłażanowy atrament, chłodny papier, żółć i malina. */
 :root{--ink:#2b1638;--ink2:#43264f;--pap:#fff;--bg:#e9e5f0;--soft:#f5f2f9;--line:#c6bcd2;--dim:#63526e;--yel:#ffcf1f;--ras:#c81b55;--ok:#14704a;--bad:#a8331c;--focus:#1457d6;
 --cond:"Bahnschrift Condensed","Bahnschrift","DIN Condensed","Roboto Condensed","Arial Narrow",system-ui,sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
 *{box-sizing:border-box}[hidden]{display:none!important}
