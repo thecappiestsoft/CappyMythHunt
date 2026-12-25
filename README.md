@@ -1,5 +1,7 @@
 # CappyMythHunt
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyMythHunt na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappymythhunt/)
+
 **Śledztwa w sprawie popularnych mitów.** Kapi przynosi rewelację od wujka, a Ty sprawdzasz, czy to prawda: odwracasz karty dowodów, oceniasz źródła i rozmawiasz z Kapim tak, żeby go przekonać, a nie obrazić. Działa w przeglądarce, bez instalacji i konta, po polsku i po angielsku. Internet jest potrzebny tylko do lekcji z telefonami. Dla szkoły podstawowej (klasy 6–8), liceum i technikum.
 
 **Uruchom:** otwórz `index.html` albo jednoplikową wersję `dist/CappyMythHunt.html`.
