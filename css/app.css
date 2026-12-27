@@ -7,7 +7,7 @@ h1,h2,h3,h4,p,ul,ol,fieldset,legend{margin:0;padding:0;border:0}ul,ol{list-style
 h2,h3,h4{font-family:var(--cond);font-stretch:condensed;line-height:1.12;text-wrap:balance}h2{font-size:32px}h3{font-size:22px}h4{font-size:18px;margin-top:6px}
 button{cursor:pointer;background:var(--pap);border:2px solid var(--ink);border-radius:3px;padding:9px 16px;min-height:44px;font-weight:600}button:hover:not(:disabled){background:var(--yel)}button:disabled{opacity:.45;cursor:default}
 button.go{background:var(--ras);border-color:var(--ras);color:#fff}button.go:hover:not(:disabled){background:var(--ink);border-color:var(--ink)}button.plain{background:none;border-color:transparent;text-decoration:underline}
-:focus-visible{outline:3px solid var(--focus);outline-offset:2px}main:focus,.ctl:focus,#phr:focus{outline:0}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;box-shadow:0 0 0 2px #fff,0 0 0 7px #fff}main:focus,.ctl:focus,#phr:focus,#chat:focus-visible{box-shadow:none}main:focus,.ctl:focus,#phr:focus{outline:0}
 .dim{color:var(--dim)}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row.end{padding-top:4px}
 input:not([type=checkbox]),select,textarea{width:100%;background:#fff;border:2px solid var(--line);border-radius:3px;padding:9px 10px;min-height:44px}textarea{resize:vertical}input[type=checkbox]{width:22px;height:22px;accent-color:var(--ras);flex:none}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:10px;z-index:9}

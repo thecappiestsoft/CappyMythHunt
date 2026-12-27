@@ -59,7 +59,7 @@ R.hostBox = () => {
 /* ---------- dołączanie ---------- */
 R.joinBox = () => {
   if (!R.on || R.host) return null; if (!R.form || R.formLang !== S.lang) { R.form = h('div', { class: 'kr' }); R.formLang = S.lang; const link = !!KR.parseJoin(location.hash), f = KR.ui.join(R.form, cfg(), { lang: S.lang, nick: false, focus: link, onJoin: enter }); if (link) setTimeout(f.submit, 0); }
-  return h('section', { class: 'box rm join' }, h('h3', {}, L('Mam kod od nauczyciela|I have a code from my teacher')), R.form);
+  return h('section', { class: 'box rm join' }, h('h3', { 'aria-level': 2 }, L('Mam kod od nauczyciela|I have a code from my teacher')), R.form);
 };
 
 /* ---------- telefon ---------- */

@@ -15,7 +15,7 @@ let tt; U.toast = m => { const e = $('toast'); e.textContent = L(m); e.classList
 U.copy = async t => { try { await navigator.clipboard.writeText(t); } catch (e) { const a = h('textarea', { 'aria-hidden': 'true' }); a.value = t; document.body.append(a); a.select(); document.execCommand('copy'); a.remove(); } U.toast('Link skopiowany.|Link copied.'); };
 U.download = (name, text) => { const a = h('a', { href: URL.createObjectURL(new Blob([text], { type: 'application/json' })), download: name }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
 U.base = () => location.href.split('#')[0];
-const dlg = $('dlg'); U.dialog = (...kids) => { dlg.replaceChildren(...kids); if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; }; U.close = () => dlg.open && dlg.close(); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+const dlg = $('dlg'); U.dialog = (...kids) => { dlg.replaceChildren(...kids); const g = dlg.querySelector('h2,h3'); if (g) dlg.setAttribute('aria-label', g.textContent); if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; }; U.close = () => dlg.open && dlg.close(); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 U.print = (...kids) => { $('print').replaceChildren(...kids); window.print(); };
 
 U.SUBJ = { bio: 'Biologia|Biology', fiz: 'Fizyka|Physics', geo: 'Geografia|Geography', his: 'Historia|History', che: 'Chemia|Chemistry', inf: 'Informatyka|Computing', own: 'Własne|Custom' };
