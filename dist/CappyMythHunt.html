@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>CappyMythHunt – śledztwa w sprawie mitów</title>
+<meta name="cappy-a11y" content="v1">
   <meta name="description" content="CappyMythHunt – gra detektywistyczna o sprawdzaniu informacji: mity i prawdziwe ciekawostki z biologii, fizyki, geografii, historii, chemii i informatyki. Za darmo, bez konta, offline. © 2026 CappySoft.pl">
   <meta name="theme-color" content="#2b1638">
-  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTAiIGZpbGw9IiMyYjE2MzgiLz48Y2lyY2xlIGN4PSIyOSIgY3k9IjI4IiByPSIxOSIgZmlsbD0iI2ZmY2YxZiIvPjxwYXRoIGQ9Ik00MiAzOGwxNiAxNi02IDYtMTYtMTZ6IiBmaWxsPSIjYzgxYjU1Ii8+PHBhdGggZD0iTTE4IDIycTAtOCAxMS04dDExIDh2MTJxMCA4LTExIDh0LTExLTh6IiBmaWxsPSIjOGY1ODMwIi8+PHBhdGggZD0iTTIyIDMycTAtNCA3LTR0NyA0djRxMCA1LTcgNXQtNy01eiIgZmlsbD0iIzZmNDEyNCIvPjxjaXJjbGUgY3g9IjIzIiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjwvc3ZnPgo=" type="image/svg+xml">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTAiIGZpbGw9IiMyYjE2MzgiLz48Y2lyY2xlIGN4PSIyOSIgY3k9IjI4IiByPSIxOSIgZmlsbD0iI2ZmY2YxZiIvPjxwYXRoIGQ9Ik00MiAzOGwxNiAxNi02IDYtMTYtMTZ6IiBmaWxsPSIjYzgxYjU1Ii8+PHBhdGggZD0iTTE4IDIycTAtOCAxMS04dDExIDh2MTJxMCA4LTExIDh0LTExLTh6IiBmaWxsPSIjOGY1ODMwIi8+PHBhdGggZD0iTTIyIDMycTAtNCA3LTR0NyA0djRxMCA1LTcgNXQtNy01eiIgZmlsbD0iIzZmNDEyNCIvPjxjaXJjbGUgY3g9IjIzIiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjwvc3ZnPg0K" type="image/svg+xml">
   <style>
 /* CappyMythHunt – seria kieszonkowych kryminałów: bakłażanowy atrament, chłodny papier, żółć i malina. */
 :root{--ink:#2b1638;--ink2:#43264f;--pap:#fff;--bg:#e9e5f0;--soft:#f5f2f9;--line:#c6bcd2;--dim:#63526e;--yel:#ffcf1f;--ras:#c81b55;--ok:#14704a;--bad:#a8331c;--focus:#1457d6;
@@ -17,7 +18,7 @@ h1,h2,h3,h4,p,ul,ol,fieldset,legend{margin:0;padding:0;border:0}ul,ol{list-style
 h2,h3,h4{font-family:var(--cond);font-stretch:condensed;line-height:1.12;text-wrap:balance}h2{font-size:32px}h3{font-size:22px}h4{font-size:18px;margin-top:6px}
 button{cursor:pointer;background:var(--pap);border:2px solid var(--ink);border-radius:3px;padding:9px 16px;min-height:44px;font-weight:600}button:hover:not(:disabled){background:var(--yel)}button:disabled{opacity:.45;cursor:default}
 button.go{background:var(--ras);border-color:var(--ras);color:#fff}button.go:hover:not(:disabled){background:var(--ink);border-color:var(--ink)}button.plain{background:none;border-color:transparent;text-decoration:underline}
-:focus-visible{outline:3px solid var(--focus);outline-offset:2px}main:focus,.ctl:focus,#phr:focus{outline:0}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;box-shadow:0 0 0 2px #fff,0 0 0 7px #fff}main:focus,.ctl:focus,#phr:focus,#chat:focus-visible{box-shadow:none}main:focus,.ctl:focus,#phr:focus{outline:0}
 .dim{color:var(--dim)}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row.end{padding-top:4px}
 input:not([type=checkbox]),select,textarea{width:100%;background:#fff;border:2px solid var(--line);border-radius:3px;padding:9px 10px;min-height:44px}textarea{resize:vertical}input[type=checkbox]{width:22px;height:22px;accent-color:var(--ras);flex:none}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:10px;z-index:9}
@@ -1073,7 +1074,7 @@ let tt; U.toast = m => { const e = $('toast'); e.textContent = L(m); e.classList
 U.copy = async t => { try { await navigator.clipboard.writeText(t); } catch (e) { const a = h('textarea', { 'aria-hidden': 'true' }); a.value = t; document.body.append(a); a.select(); document.execCommand('copy'); a.remove(); } U.toast('Link skopiowany.|Link copied.'); };
 U.download = (name, text) => { const a = h('a', { href: URL.createObjectURL(new Blob([text], { type: 'application/json' })), download: name }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
 U.base = () => location.href.split('#')[0];
-const dlg = $('dlg'); U.dialog = (...kids) => { dlg.replaceChildren(...kids); if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; }; U.close = () => dlg.open && dlg.close(); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+const dlg = $('dlg'); U.dialog = (...kids) => { dlg.replaceChildren(...kids); const g = dlg.querySelector('h2,h3'); if (g) dlg.setAttribute('aria-label', g.textContent); if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; }; U.close = () => dlg.open && dlg.close(); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 U.print = (...kids) => { $('print').replaceChildren(...kids); window.print(); };
 
 U.SUBJ = { bio: 'Biologia|Biology', fiz: 'Fizyka|Physics', geo: 'Geografia|Geography', his: 'Historia|History', che: 'Chemia|Chemistry', inf: 'Informatyka|Computing', own: 'Własne|Custom' };
@@ -2272,7 +2273,7 @@ R.hostBox = () => {
 /* ---------- dołączanie ---------- */
 R.joinBox = () => {
   if (!R.on || R.host) return null; if (!R.form || R.formLang !== S.lang) { R.form = h('div', { class: 'kr' }); R.formLang = S.lang; const link = !!KR.parseJoin(location.hash), f = KR.ui.join(R.form, cfg(), { lang: S.lang, nick: false, focus: link, onJoin: enter }); if (link) setTimeout(f.submit, 0); }
-  return h('section', { class: 'box rm join' }, h('h3', {}, L('Mam kod od nauczyciela|I have a code from my teacher')), R.form);
+  return h('section', { class: 'box rm join' }, h('h3', { 'aria-level': 2 }, L('Mam kod od nauczyciela|I have a code from my teacher')), R.form);
 };
 
 /* ---------- telefon ---------- */
@@ -2328,10 +2329,10 @@ const rer = keep => { const y = window.scrollY; KM.render(); if (keep) window.sc
 /* ---------- panel nauczyciela ---------- */
 const sheet = c => {
   const v = KM.derive(c.cards), best = v ? KM.bestFile(c, v) : [];
-  return h('div', { class: 'sheet' }, h('p', {}, L('Werdykt: |Verdict: '), U.stamp(c.verdict)), h('p', {}, L(c.why)), h('h4', {}, L('Prawdziwe źródła|Real sources')), KM.refsList(c),
-    c.q.length ? [h('h4', {}, L('Pytania na lekcję|Questions for the lesson')), h('ul', {}, c.q.map(q => h('li', {}, L(q))))] : null, c.try ? [h('h4', {}, L('Doświadczenie|Experiment')), h('p', {}, L(c.try))] : null,
-    h('h4', {}, L('Karty i ich ocena|Cards and their ratings')), h('p', { class: 'dim' }, L('Gwiazdka oznacza kartę ze wzorcowej teczki. Źródła na kartach są zmyślone.|A star marks a card from the model file. Sources on the cards are made up.')),
-    h('div', { class: 'tw' }, h('table', {}, h('thead', {}, h('tr', {}, ['Karta|Card', 'Strona|Side', ...U.QS, 'Suma|Total'].map(x => h('th', { scope: 'col' }, L(x))))), h('tbody', {}, c.cards.map((k, i) => h('tr', {}, h('td', {}, best.includes(i) ? h('b', {}, '★ ') : null, L(k.x), h('small', {}, L(k.src))), h('td', {}, L(U.SIDE[k.s])), [...k.f].map(f => h('td', {}, L(f === '1' ? 'tak|yes' : 'nie|no'))), h('td', {}, KM.cred(k) + '/3')))))));
+  return h('div', { class: 'sheet' }, h('p', {}, L('Werdykt: |Verdict: '), U.stamp(c.verdict)), h('p', {}, L(c.why)), h('h4', { 'aria-level': 3 }, L('Prawdziwe źródła|Real sources')), KM.refsList(c),
+    c.q.length ? [h('h4', { 'aria-level': 3 }, L('Pytania na lekcję|Questions for the lesson')), h('ul', {}, c.q.map(q => h('li', {}, L(q))))] : null, c.try ? [h('h4', { 'aria-level': 3 }, L('Doświadczenie|Experiment')), h('p', {}, L(c.try))] : null,
+    h('h4', { 'aria-level': 3 }, L('Karty i ich ocena|Cards and their ratings')), h('p', { class: 'dim' }, L('Gwiazdka oznacza kartę ze wzorcowej teczki. Źródła na kartach są zmyślone.|A star marks a card from the model file. Sources on the cards are made up.')),
+    h('div', { class: 'tw', tabindex: 0, role: 'group', 'aria-label': L('Karty i ich ocena|Cards and their ratings') }, h('table', {}, h('thead', {}, h('tr', {}, ['Karta|Card', 'Strona|Side', ...U.QS, 'Suma|Total'].map(x => h('th', { scope: 'col' }, L(x))))), h('tbody', {}, c.cards.map((k, i) => h('tr', {}, h('td', {}, best.includes(i) ? h('b', {}, '★ ') : null, L(k.x), h('small', {}, L(k.src))), h('td', {}, L(U.SIDE[k.s])), [...k.f].map(f => h('td', {}, L(f === '1' ? 'tak|yes' : 'nie|no'))), h('td', {}, KM.cred(k) + '/3')))))));
 };
 const openFile = () => { const i = h('input', { type: 'file', accept: '.cappymyth,.kapimyth,.json,application/json', onchange: async () => { const f = i.files[0]; if (!f) return; try { if (f.size > 200000) throw new Error('size'); KM.addOwn(KM.clean(JSON.parse(await f.text()))); U.toast('Sprawa dodana na półkę.|Case added to the shelf.'); rer(true); } catch (e) { U.toast('To nie jest plik sprawy CappyMythHunt.|This is not a CappyMythHunt case file.'); } } }); i.click(); };
 KM.teacherView = () => [
@@ -2407,7 +2408,7 @@ const chrome = () => {
   const nav = (v, t) => btn(t, () => go(v), { 'aria-current': G.view === v ? 'page' : null });
   $('top').replaceChildren(...[h('h1', {}, h('button', { type: 'button', class: 'logo', onclick: () => inRoom || go('shelf') }, 'Cappy', h('b', {}, 'Myth'), 'Hunt')),
     inRoom ? null : h('nav', { 'aria-label': L('Główne|Main') }, nav('shelf', 'Sprawy|Cases'), nav('class', 'Klasa|Class'), nav('teacher', 'Dla nauczyciela|For teachers')),
-    btn('EN|PL', () => { S.lang = U.en() ? 'pl' : 'en'; save(); render(); }, { class: 'lang', 'aria-label': 'Switch to English|Przełącz na polski'.split('|')[U.en() ? 1 : 0] })].filter(Boolean));
+    btn('EN|PL', () => { S.lang = U.en() ? 'pl' : 'en'; save(); render(); }, { class: 'lang', 'aria-label': 'EN, switch to English|PL, przełącz na polski'.split('|')[U.en() ? 1 : 0] })].filter(Boolean));
   $('foot').replaceChildren(h('span', {}, L('Źródła na kartach są zmyślone, choć typowe. Prawdziwe źródła są przy wyjaśnieniach.|Sources on the cards are made up, though typical. Real sources are listed with the explanations.')), h('span', {}, '© 2026 ', h('a', { href: 'https://cappysoft.pl', target: '_blank', rel: 'noopener' }, 'CappySoft.pl')));
 };
 const go = KM.go = (v, id) => { if (KM.room.guest) return render(); U.close(); G.view = v; if (v === 'case') { G.cs = U.find(id); G.say = null; if (!G.cs) G.view = 'shelf'; } render(); window.scrollTo(0, 0); main.focus({ preventScroll: true }); };
@@ -2419,7 +2420,8 @@ const render = KM.render = () => {
   paint(); if (at < 0 || a.isConnected && document.activeElement === a) return;
   const now = [...box.querySelectorAll(FOC)].filter(e => !e.disabled), same = now.filter(e => e.tagName === a.tagName && name(e) === nm), old = was.slice(0, at).filter(e => name(e) === nm && e.tagName === a.tagName).length, to = same[Math.min(old, same.length - 1)] || now[Math.min(at, now.length - 1)]; if (to) to.focus({ preventScroll: true });
 };
-const paint = () => { chrome(); if (KM.room.guest) { main.className = 'v-guest'; return main.replaceChildren(...KM.room.guestView().filter(Boolean)); } main.className = 'v-' + G.view; main.replaceChildren(...[].concat(({ shelf, case: caseView, teacher: KM.teacherView, class: KM.classView, edit: KM.editView })[G.view]()).filter(Boolean)); };
+const NAZWA = { class: 'Klasa|Class', teacher: 'Dla nauczyciela|For teachers', edit: 'Edytor spraw|Case editor' };
+const paint = () => { document.title = (G.view === 'case' && G.cs ? L(G.cs.claim) + ' – ' : NAZWA[G.view] ? L(NAZWA[G.view]) + ' – ' : '') + 'CappyMythHunt' + (G.view === 'shelf' ? L(' – śledztwa w sprawie mitów| – myth investigations') : ''); chrome(); if (KM.room.guest) { main.className = 'v-guest'; return main.replaceChildren(...KM.room.guestView().filter(Boolean)); } main.className = 'v-' + G.view; main.replaceChildren(...[].concat(({ shelf, case: caseView, teacher: KM.teacherView, class: KM.classView, edit: KM.editView })[G.view]()).filter(Boolean)); };
 
 /* ---------- półka ---------- */
 const shelf = () => {

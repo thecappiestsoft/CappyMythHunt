@@ -11,7 +11,7 @@ const chrome = () => {
   const nav = (v, t) => btn(t, () => go(v), { 'aria-current': G.view === v ? 'page' : null });
   $('top').replaceChildren(...[h('h1', {}, h('button', { type: 'button', class: 'logo', onclick: () => inRoom || go('shelf') }, 'Cappy', h('b', {}, 'Myth'), 'Hunt')),
     inRoom ? null : h('nav', { 'aria-label': L('Główne|Main') }, nav('shelf', 'Sprawy|Cases'), nav('class', 'Klasa|Class'), nav('teacher', 'Dla nauczyciela|For teachers')),
-    btn('EN|PL', () => { S.lang = U.en() ? 'pl' : 'en'; save(); render(); }, { class: 'lang', 'aria-label': 'Switch to English|Przełącz na polski'.split('|')[U.en() ? 1 : 0] })].filter(Boolean));
+    btn('EN|PL', () => { S.lang = U.en() ? 'pl' : 'en'; save(); render(); }, { class: 'lang', 'aria-label': 'EN, switch to English|PL, przełącz na polski'.split('|')[U.en() ? 1 : 0] })].filter(Boolean));
   $('foot').replaceChildren(h('span', {}, L('Źródła na kartach są zmyślone, choć typowe. Prawdziwe źródła są przy wyjaśnieniach.|Sources on the cards are made up, though typical. Real sources are listed with the explanations.')), h('span', {}, '© 2026 ', h('a', { href: 'https://cappysoft.pl', target: '_blank', rel: 'noopener' }, 'CappySoft.pl')));
 };
 const go = KM.go = (v, id) => { if (KM.room.guest) return render(); U.close(); G.view = v; if (v === 'case') { G.cs = U.find(id); G.say = null; if (!G.cs) G.view = 'shelf'; } render(); window.scrollTo(0, 0); main.focus({ preventScroll: true }); };
@@ -23,7 +23,8 @@ const render = KM.render = () => {
   paint(); if (at < 0 || a.isConnected && document.activeElement === a) return;
   const now = [...box.querySelectorAll(FOC)].filter(e => !e.disabled), same = now.filter(e => e.tagName === a.tagName && name(e) === nm), old = was.slice(0, at).filter(e => name(e) === nm && e.tagName === a.tagName).length, to = same[Math.min(old, same.length - 1)] || now[Math.min(at, now.length - 1)]; if (to) to.focus({ preventScroll: true });
 };
-const paint = () => { chrome(); if (KM.room.guest) { main.className = 'v-guest'; return main.replaceChildren(...KM.room.guestView().filter(Boolean)); } main.className = 'v-' + G.view; main.replaceChildren(...[].concat(({ shelf, case: caseView, teacher: KM.teacherView, class: KM.classView, edit: KM.editView })[G.view]()).filter(Boolean)); };
+const NAZWA = { class: 'Klasa|Class', teacher: 'Dla nauczyciela|For teachers', edit: 'Edytor spraw|Case editor' };
+const paint = () => { document.title = (G.view === 'case' && G.cs ? L(G.cs.claim) + ' – ' : NAZWA[G.view] ? L(NAZWA[G.view]) + ' – ' : '') + 'CappyMythHunt' + (G.view === 'shelf' ? L(' – śledztwa w sprawie mitów| – myth investigations') : ''); chrome(); if (KM.room.guest) { main.className = 'v-guest'; return main.replaceChildren(...KM.room.guestView().filter(Boolean)); } main.className = 'v-' + G.view; main.replaceChildren(...[].concat(({ shelf, case: caseView, teacher: KM.teacherView, class: KM.classView, edit: KM.editView })[G.view]()).filter(Boolean)); };
 
 /* ---------- półka ---------- */
 const shelf = () => {
