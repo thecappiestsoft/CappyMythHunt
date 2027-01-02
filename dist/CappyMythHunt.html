@@ -4,10 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>CappyMythHunt – śledztwa w sprawie mitów</title>
+<link rel="canonical" href="https://app.cappysoft.pl/CappyMythHunt/">
+<style>.cs-o{display:inline-block;margin-left:.75em;padding:4px 0;color:inherit;text-decoration:underline}html[lang|=en] .cs-o>[lang=pl],html:not([lang|=en]) .cs-o>[lang=en]{display:none}</style>
 <meta name="cappy-a11y" content="v1">
   <meta name="description" content="CappyMythHunt – gra detektywistyczna o sprawdzaniu informacji: mity i prawdziwe ciekawostki z biologii, fizyki, geografii, historii, chemii i informatyki. Za darmo, bez konta, offline. © 2026 CappySoft.pl">
   <meta name="theme-color" content="#2b1638">
-  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTAiIGZpbGw9IiMyYjE2MzgiLz48Y2lyY2xlIGN4PSIyOSIgY3k9IjI4IiByPSIxOSIgZmlsbD0iI2ZmY2YxZiIvPjxwYXRoIGQ9Ik00MiAzOGwxNiAxNi02IDYtMTYtMTZ6IiBmaWxsPSIjYzgxYjU1Ii8+PHBhdGggZD0iTTE4IDIycTAtOCAxMS04dDExIDh2MTJxMCA4LTExIDh0LTExLTh6IiBmaWxsPSIjOGY1ODMwIi8+PHBhdGggZD0iTTIyIDMycTAtNCA3LTR0NyA0djRxMCA1LTcgNXQtNy01eiIgZmlsbD0iIzZmNDEyNCIvPjxjaXJjbGUgY3g9IjIzIiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjwvc3ZnPg0K" type="image/svg+xml">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTAiIGZpbGw9IiMyYjE2MzgiLz48Y2lyY2xlIGN4PSIyOSIgY3k9IjI4IiByPSIxOSIgZmlsbD0iI2ZmY2YxZiIvPjxwYXRoIGQ9Ik00MiAzOGwxNiAxNi02IDYtMTYtMTZ6IiBmaWxsPSIjYzgxYjU1Ii8+PHBhdGggZD0iTTE4IDIycTAtOCAxMS04dDExIDh2MTJxMCA4LTExIDh0LTExLTh6IiBmaWxsPSIjOGY1ODMwIi8+PHBhdGggZD0iTTIyIDMycTAtNCA3LTR0NyA0djRxMCA1LTcgNXQtNy01eiIgZmlsbD0iIzZmNDEyNCIvPjxjaXJjbGUgY3g9IjIzIiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjxjaXJjbGUgY3g9IjM1IiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iIzI0MTEyZiIvPjwvc3ZnPgo=" type="image/svg+xml">
   <style>
 /* CappyMythHunt – seria kieszonkowych kryminałów: bakłażanowy atrament, chłodny papier, żółć i malina. */
 :root{--ink:#2b1638;--ink2:#43264f;--pap:#fff;--bg:#e9e5f0;--soft:#f5f2f9;--line:#c6bcd2;--dim:#63526e;--yel:#ffcf1f;--ras:#c81b55;--ok:#14704a;--bad:#a8331c;--focus:#1457d6;
@@ -2410,7 +2412,7 @@ const chrome = () => {
   $('top').replaceChildren(...[h('h1', {}, h('button', { type: 'button', class: 'logo', onclick: () => inRoom || go('shelf') }, 'Cappy', h('b', {}, 'Myth'), 'Hunt')),
     inRoom ? null : h('nav', { 'aria-label': L('Główne|Main') }, nav('shelf', 'Sprawy|Cases'), nav('class', 'Klasa|Class'), nav('teacher', 'Dla nauczyciela|For teachers')),
     btn('EN|PL', () => { S.lang = U.en() ? 'pl' : 'en'; save(); render(); }, { class: 'lang', 'aria-label': 'EN, switch to English|PL, przełącz na polski'.split('|')[U.en() ? 1 : 0] })].filter(Boolean));
-  $('foot').replaceChildren(h('span', {}, L('Źródła na kartach są zmyślone, choć typowe. Prawdziwe źródła są przy wyjaśnieniach.|Sources on the cards are made up, though typical. Real sources are listed with the explanations.')), h('span', {}, '© 2026 ', h('a', { href: 'https://cappysoft.pl', target: '_blank', rel: 'noopener' }, 'CappySoft.pl')));
+  $('foot').replaceChildren(h('span', {}, L('Źródła na kartach są zmyślone, choć typowe. Prawdziwe źródła są przy wyjaśnieniach.|Sources on the cards are made up, though typical. Real sources are listed with the explanations.')), h('span', {}, '© 2026 ', h('a', { href: 'https://cappysoft.pl', target: '_blank', rel: 'noopener' }, 'CappySoft.pl'), h('a', { class: 'cs-o', href: 'https://cappysoft.pl/2026/12/25/cappymythhunt/', target: '_blank', rel: 'noopener' }, h('span', { lang: 'pl' }, 'O aplikacji na CappySoft.pl'), h('span', { lang: 'en' }, 'About this app on CappySoft.pl'))));
 };
 const go = KM.go = (v, id) => { if (KM.room.guest) return render(); U.close(); G.view = v; if (v === 'case') { G.cs = U.find(id); G.say = null; if (!G.cs) G.view = 'shelf'; } render(); window.scrollTo(0, 0); main.focus({ preventScroll: true }); };
 KM.view = () => G.view;
